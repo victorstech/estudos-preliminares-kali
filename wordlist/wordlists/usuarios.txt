@@ -1,0 +1,14 @@
+admin
+root
+msfadmin
+user
+service
+postgres
+mysql
+tomcat
+ftp
+anonymous
+guest
+test
+support
+backup
